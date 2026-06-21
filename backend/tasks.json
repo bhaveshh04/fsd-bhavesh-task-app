@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "Set up project repository",
+    "description": "Initialize Git repo and push first commit",
+    "completed": true,
+    "priority": "High",
+    "dueDate": "2026-06-10"
+  },
+  {
+    "id": "2",
+    "title": "Design database schema",
+    "description": "Plan task model fields and structure",
+    "completed": false,
+    "priority": "Medium",
+    "dueDate": "2026-06-25"
+  },
+  {
+    "id": "3",
+    "title": "Build REST API",
+    "description": "Implement CRUD endpoints with Express",
+    "completed": false,
+    "priority": "High",
+    "dueDate": "2026-06-18"
+  }
+]

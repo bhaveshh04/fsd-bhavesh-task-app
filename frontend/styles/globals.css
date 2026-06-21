@@ -1,0 +1,44 @@
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body[data-theme="dark"] {
+  background-color: #0b0d12;
+  color: #e7e9ee;
+}
+
+body[data-theme="light"] {
+  background-color: #f4f4f8;
+  color: #191b22;
+}
+
+.task-completed {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+
+.mono {
+  font-family: "JetBrains Mono", monospace;
+}
+
+::selection {
+  background: #7c5cfc;
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
